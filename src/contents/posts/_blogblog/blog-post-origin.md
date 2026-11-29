@@ -1,11 +1,11 @@
 ---
-title: 「部落格文章（与他们的产地）」：我怎么写博客文章
-pubDatetime: 2026-11-27T15:59:46+08:00
+title: 「部落格文章（与他们的产地）」：我和我的博客
+pubDatetime: 2026-11-29T18:26:03+08:00
 description: Meowjay 正在介绍自己的小窝。
 tags:
   - Blogblog同乐会
   - 博客
-draft: true
+draft: false
 featured: false
 ---
 
@@ -18,11 +18,11 @@ featured: false
 
 上次参加同乐会居然已经是 7 月的事情了呢。之后就因为各种各样的原因没有参加了。想想还是有点可惜，尤其是 [8 月的主题](https://blog.ikukaroom.com/ichigo-ichie/) 感觉很对我的胃口。或许之后会找个机会补上。
 
-另外容我小小的吐槽一下，怎么好像同乐会的主题名越来越长了啊喂！或许你已经发现了，[专门为同乐会而写的文章](/tags/blogblog同乐会/) 标题都会包含当期的主题名，_~~（[日本食品包装上的「製造所固有記号」有什么用？](/posts/factory-unique-code/) 除外，这篇是活动之前就写好的）~~_，还要再加上些别的才完成。这个月的主题名就直接去到了 13 个字符，留给我的发挥空间就少了很多。
+另外小小的吐槽一下，怎么好像同乐会的主题名越来越长了啊喂！或许你已经发现了，[专门为同乐会而写的文章](/tags/blogblog同乐会/) 标题都会包含当期的主题名，_~~（[日本食品包装上的「製造所固有記号」有什么用？](/posts/factory-unique-code/) 除外，这篇是活动之前就写好的）~~_，还要再加上些别的才完成。这个月的主题名就直接去到了 13 个字符，留给我的发挥空间就少了很多。
 
 所以接下来还没定主题名的主持人能不能取稍微短一些的主题名，_~~不然我会很困扰XD~~_
 
-## 写博客的心路历程
+## 从哪里来
 
 ### “因为很酷啊”
 
@@ -36,11 +36,9 @@ featured: false
 
 直到今年年初，我看到 [Wiwi](https://wiwi.blog) 发起的同乐会，才重燃了写博客的热情。这才有了现在这个站。虽然说还是有些免不了三分钟热度，但一路下来也写了不少文章。如果说最喜欢的文章，或许是 [99 度的水怎么就不能喝了](/posts/100-celsius) 吧。
 
-在 [Indieping](https://indieping.giveanornot.com/meowjay.cc) 也看到一些别人 Link 我，真的感觉好神奇。
+## 在哪里
 
-虽然说我现在还是没想明白为什么要干这些事情，不过至少现在看起来还是很好玩的。那就继续写下去吧。
-
-## 写博客用到的
+我一般在我的台式电脑上写作。配上以下工具。
 
 - SSG[^4]
   - [Astro](https://astro.build)，配上稍微改过的 AstroPaper 主题。
@@ -55,6 +53,12 @@ featured: false
   - Cloudflare Workers[^6]
 - 还有一些别的
 
+## 到哪里去
+
+在 [Indieping](https://indieping.giveanornot.com/meowjay.cc) 也看到一些别人 Link 我，真的感觉好神奇。
+
+虽然说我现在还是没想明白为什么要干这些事情，不过至少现在看起来还是很好玩的。那就继续写下去吧。
+
 ## Footnote
 
 [^1]: 遗憾的是，Wayback Machine 没有收录这个站，所以已经成失传媒体了~
@@ -67,4 +71,4 @@ featured: false
 
 [^5]: [你應該用 git](https://wiwi.blog/blog/you-should-use-git)
 
-[^6]: 我看有些人说要用 Pages，其实不然，现在 Workers 也可以托管静态站了，大概步骤可以看[这里](https://developers.cloudflare.com/workers/framework-guides/web-apps/astro/#if-you-have-a-static-site)。
+[^6]: 我看有些人说要用 Pages，其实现在 Workers 也可以托管静态站了，大概步骤可以看[这里](https://developers.cloudflare.com/workers/framework-guides/web-apps/astro/#if-you-have-a-static-site)。
