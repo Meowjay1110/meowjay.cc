@@ -35,7 +35,9 @@ const { page } = Astro.props;
   <Header />
   <Main pageTitle="Jottings" pageDesc="Scattered thoughts and notes.">
     <ul>
-      {page.data.map(entry => <JottingEntry {...entry} />)}
+      {page.data.map(entry => (
+        <JottingEntry {...entry} />
+      ))}
     </ul>
   </Main>
 

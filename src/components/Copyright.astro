@@ -31,31 +31,29 @@ if (copyright) {
 }
 ---
 
-{
-  isStrict ? (
-    <>
-      <p class="font-bold text-red-600 dark:text-red-400">
-        <span class="mr-2">🚫</span>此文章不开放转载和再创作
+{isStrict ? (
+  <>
+    <p class="font-bold text-red-600 dark:text-red-400">
+      <span class="mr-2">🚫</span>此文章不开放转载和再创作
+    </p>
+  </>
+) : (
+  <>
+    {isCustom && (
+      <p class="mb-2 font-bold text-accent">
+        <span class="mr-2">✨</span>此文章以不同的协议进行授权
       </p>
-    </>
-  ) : (
-    <>
-      {isCustom && (
-        <p class="mb-2 font-bold text-accent">
-          <span class="mr-2">✨</span>此文章以不同的协议进行授权
-        </p>
-      )}
-      <p>
-        本文章以
-        <LinkButton
-          href={copyrightInfo.href}
-          class="font-medium underline decoration-accent/30 decoration-dashed underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"
-          title={copyrightInfo.name}
-        >
-          {copyrightInfo.name}
-        </LinkButton>
-        许可协议进行授权。
-      </p>
-    </>
-  )
-}
+    )}
+    <p>
+      本文章以
+      <LinkButton
+        href={copyrightInfo.href}
+        class="font-medium underline decoration-accent/30 decoration-dashed underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"
+        title={copyrightInfo.name}
+      >
+        {copyrightInfo.name}
+      </LinkButton>
+      许可协议进行授权。
+    </p>
+  </>
+)}
