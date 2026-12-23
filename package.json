@@ -3,10 +3,11 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && pagefind --site dist && cp -r dist/pagefind public/",
+    "build": "pnpm run sync:subscriptions && astro build && pagefind --site dist && cp -r dist/pagefind public/",
     "build:check": "tsc --noEmit --runExternalCode && astro build && pagefind --site dist && cp -r dist/pagefind public/",
     "preview": "astro preview",
     "sync": "astro sync",
+    "sync:subscriptions": "node scripts/sync-subscriptions.mjs",
     "astro": "astro",
     "format:check": "prettier --check .",
     "format": "prettier --write .",
