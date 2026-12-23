@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const opmlPath = path.join(rootDir, "public/my-subscriptions.opml");
-const markdownPath = path.join(rootDir, "src/contents/pages/n-subscriptions.md");
+const markdownPath = path.join(rootDir, "src/contents/pages/subscriptions.md");
 
 const XML_ENTITIES = {
   amp: "&",
