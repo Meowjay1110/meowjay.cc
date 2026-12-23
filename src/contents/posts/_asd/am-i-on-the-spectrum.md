@@ -1,5 +1,5 @@
 ---
-title: 我好像是 ASD：前篇
+title: 「ASD 求诊：前篇」：我好像是 ASD
 pubDatetime: 2026-12-01T11:39:06+08:00
 description: Meowjay 讲述他最近求诊的经历。
 tags:
