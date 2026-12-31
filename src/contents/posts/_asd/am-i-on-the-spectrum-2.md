@@ -1,5 +1,5 @@
 ---
-title: 「ASD 求诊：中篇」：评估与问诊
+title: 「ASD 求诊：后篇」：评估与问诊
 pubDatetime: 2026-12-30T17:11:45+08:00
 description: Meowjay 讲述他最近求诊的经历。
 tags:
