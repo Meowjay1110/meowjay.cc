@@ -23,6 +23,12 @@ export function getPath(
 
   const basePath = includeBase ? "/posts" : "";
 
+  // `index.md` maps to its directory path, e.g.
+  // `_asd/social-difficulties/index.md` -> `/posts/social-difficulties`
+  if (filePath && /(?:^|\/)index\.md$/.test(filePath)) {
+    return [basePath, ...(pathSegments ?? [])].join("/");
+  }
+
   // Making sure `id` does not contain the directory
   const blogId = id.split("/");
   const slug = blogId.length > 0 ? blogId.slice(-1) : blogId;
